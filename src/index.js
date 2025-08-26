@@ -1,5 +1,5 @@
 import prompts from 'prompt';
-import mainPrompt from './Prompts/prompts-main.js';
+import mainPrompt from './Prompts-schemes/prompts-main.js';
 import createRCode from './services/qrcode/create.js';
 import createPassword from './services/password/create.js';
 
